@@ -3,11 +3,19 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Router from './components/Router';
+import MenuRutas from './components/MenuRutas';
+import FormSimple from './components/FormSimple';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <h1>INDEX PRINCIPAL</h1>
+    <MenuRutas/>
+    <hr/>
+      <Router/>
+    <hr/>
+    <h2>Pies de página</h2>
   </React.StrictMode>
 );
 
